@@ -24,6 +24,8 @@
 build/
 bin/
 out/
+compile_commands.json
+mklink
 
 # Temporary files
 *.tmp
