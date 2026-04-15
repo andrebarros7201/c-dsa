@@ -1,4 +1,4 @@
-#include <stdlib.h>main
+#include <stdlib.h>
 
 #include "menu.h"
 
