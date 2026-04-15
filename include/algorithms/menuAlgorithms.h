@@ -3,4 +3,4 @@
 
 void menuAlgorithms();
 
-#endif // !MENU_ALGORITHMS_H
+#endif  // !MENU_ALGORITHMS_H

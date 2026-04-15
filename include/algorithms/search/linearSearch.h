@@ -3,4 +3,4 @@
 
 int linearSearch(const int *array, int size, int value);
 
-#endif // !LINEAR_SEARCH_H
+#endif  // !LINEAR_SEARCH_H

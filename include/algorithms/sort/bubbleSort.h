@@ -3,4 +3,4 @@
 
 int *bubbleSort(const int *array, int size);
 
-#endif // !BUBBLE_SORT_H
+#endif  // !BUBBLE_SORT_H

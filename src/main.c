@@ -1,8 +1,9 @@
-#include "menu.h"
-#include <stdlib.h>
+#include <stdlib.h>main
 
-int main(int argc, char *argv[]) {
-  system("cls");
-  menu();
-  return 0;
+#include "menu.h"
+
+int main() {
+    system("cls");
+    menu();
+    return 0;
 }

@@ -1,12 +1,13 @@
 #ifndef DOUBLY_LINKED_LIST_H
 #define DOUBLY_LINKED_LIST_H
-#include "types.h"
 #include <stdbool.h>
 
+#include "types.h"
+
 typedef struct DLL {
-  int length;
-  DLLNode *head;
-  DLLNode *tail;
+    int length;
+    DLLNode *head;
+    DLLNode *tail;
 } DLL;
 
 void initDLL(DLL *list);
@@ -26,4 +27,4 @@ bool hasValue(DLL *list, int value);
 void printDLL(DLL *list);
 void deleteList(DLL *list);
 
-#endif // !DOUBLY_LINKED_LIST_H
+#endif  // !DOUBLY_LINKED_LIST_H

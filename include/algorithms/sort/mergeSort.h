@@ -3,4 +3,4 @@
 
 int *mergeSort(const int *array, int size);
 
-#endif // !MERGE_SORT_H
+#endif  // !MERGE_SORT_H

@@ -3,4 +3,4 @@
 
 int binarySearch(const int *array, int size, int value);
 
-#endif // !BINARY_SEARCH_H
+#endif  // !BINARY_SEARCH_H

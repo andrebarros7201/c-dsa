@@ -3,4 +3,4 @@
 
 int *selectionSort(const int *array, int size);
 
-#endif // !SELECTION_SORT_H
+#endif  // !SELECTION_SORT_H

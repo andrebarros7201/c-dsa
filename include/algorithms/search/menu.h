@@ -3,4 +3,4 @@
 
 void menuSearch();
 
-#endif // !SEARCH_H
+#endif  // !SEARCH_H

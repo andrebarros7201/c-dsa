@@ -3,4 +3,4 @@
 
 void menuDataStructures();
 
-#endif // !MENU_DATA_STRUCTURES_H
+#endif  // !MENU_DATA_STRUCTURES_H

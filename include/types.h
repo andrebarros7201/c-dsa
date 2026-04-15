@@ -3,15 +3,15 @@
 
 // Node for Linked List, Stack, Queue, etc...
 typedef struct Node {
-  int value;
-  struct Node *next;
+    int value;
+    struct Node *next;
 } Node;
 
 // Type for Doubly Linked List
 typedef struct DLLNode {
-  int value;
-  struct DLLNode *prev;
-  struct DLLNode *next;
+    int value;
+    struct DLLNode *prev;
+    struct DLLNode *next;
 } DLLNode;
 
-#endif // !TYPES_H
+#endif  // !TYPES_H
